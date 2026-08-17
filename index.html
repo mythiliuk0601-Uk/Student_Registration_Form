@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Registration Form</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="page"><div class="form-container">
+<h1>Student Registration Form</h1>
+<form id="studentForm" novalidate>
+<div class="row"><label>Roll no. :</label><div><input type="text" id="rollNo"><span class="error" id="rollNoError"></span></div></div>
+<div class="row"><label>Student name :</label><div class="two-inputs"><div><input type="text" id="firstName" placeholder="First Name"><span class="error" id="firstNameError"></span></div><div><input type="text" id="lastName" placeholder="Last Name"><span class="error" id="lastNameError"></span></div></div></div>
+<div class="row"><label>Father's name :</label><div><input type="text" id="fatherName"><span class="error" id="fatherNameError"></span></div></div>
+<div class="row"><label>Date of birth :</label><div class="dob-area"><input type="date" id="dob"><span class="date-hint">(DD-MM-YYYY)</span><span class="error" id="dobError"></span></div></div>
+<div class="row"><label>Mobile no. :</label><div class="mobile-area"><select id="countryCode"><option>+91</option></select><input type="tel" id="mobile" maxlength="10"><span class="error" id="mobileError"></span></div></div>
+<div class="row"><label>Email id :</label><div><input type="email" id="email"><span class="error" id="emailError"></span></div></div>
+<div class="row"><label>Password :</label><div><input type="password" id="password"><span class="error" id="passwordError"></span></div></div>
+<div class="row"><label>Gender :</label><div class="options"><label><input type="radio" name="gender" value="Male"> Male</label><label><input type="radio" name="gender" value="Female"> Female</label></div><span class="error" id="genderError"></span></div>
+<div class="row"><label>Department :</label><div class="options"><label><input type="checkbox" name="department" value="CSE"> CSE</label><label><input type="checkbox" name="department" value="IT"> IT</label><label><input type="checkbox" name="department" value="ECE"> ECE</label><label><input type="checkbox" name="department" value="Civil"> Civil</label><label><input type="checkbox" name="department" value="Mech"> Mech</label></div><span class="error" id="departmentError"></span></div>
+<div class="row"><label>Course :</label><div><select id="course"><option value="">-------- Select Current Course --------</option><option>B.E CSE</option><option>B.E IT</option><option>B.E ECE</option><option>B.E Civil</option><option>B.E Mechanical</option></select><span class="error" id="courseError"></span></div></div>
+<div class="row"><label>Student photo :</label><div><input type="file" id="studentPhoto" accept=".jpg,.jpeg,.png"><span class="error" id="photoError"></span></div></div>
+<div class="row"><label>City :</label><div><input type="text" id="city"><span class="error" id="cityError"></span></div></div>
+<div class="row"><label>Address :</label><div><textarea id="address" rows="4"></textarea><span class="error" id="addressError"></span></div></div>
+<div class="button-area"><button type="submit">Register</button><button type="reset" id="resetButton">Reset</button></div><p id="successMessage" class="success"></p>
+</form></div></div><script src="script.js"></script>
+</body></html>
